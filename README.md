@@ -149,14 +149,23 @@ The app will be available at **http://localhost:3000**
 
 ---
 
-## 📊 Phase Roadmap
+## 📊 Development Checklist & Roadmap
 
 | Phase | Status | Description |
 |---|---|---|
-| **Phase 1** | ✅ Done | Frontend web screens with mock data (Next.js) |
-| **Phase 2** | 🔜 Planned | FastAPI backend + PostgreSQL + Redis |
-| **Phase 3** | 🔜 Planned | React Native mobile apps (Customer + Worker) |
-| **Phase 4** | 🔜 Planned | Real-time tracking, Razorpay, SMS OTP |
+| **Phase 1 – Design** | ✅ Done | Brand system, 40+ customer/worker/admin web screens (`apps/web`) |
+| **Phase 2 – Frontend** | ✅ Done | Zod validation (`@kaivora/validation`), EN/TA/HI i18n (`@kaivora/i18n`), Customer & Worker Expo mobile apps |
+| **Phase 3 – Backend** | ✅ Done | FastAPI API, 24 SQLAlchemy models, Alembic migrations, PostGIS/Haversine matching engine, JWT + RBAC |
+| **Phase 4 – Integration** | ✅ Done | `@kaivora/api-client`, WebSockets, Razorpay/Maps/FCM/OTP/Storage adapters, frontend–backend wiring |
+| **Phase 5 – Testing & Hosting** | ✅ Done | E2E, concurrency & security pytest suite, `infrastructure/` Docker/Render/Vercel deployment configs |
+
+- [x] Monorepo setup (Turborepo + pnpm workspaces)
+- [x] Customer Web & Mobile (`apps/web`, `apps/customer-mobile`)
+- [x] Worker Portal & Mobile (`apps/web`, `apps/worker-mobile`)
+- [x] Admin Dashboard (`apps/web/app/admin`)
+- [x] FastAPI Backend, Matching Engine & Alembic Migrations (`backend/`)
+- [x] Real-time WebSockets, Maps, Razorpay Webhooks & Multi-language (`en`/`ta`/`hi`)
+- [x] Deployment configs (`infrastructure/`, `vercel.json`, `docs/deployment.md`)
 
 ---
 

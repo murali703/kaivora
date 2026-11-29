@@ -15,9 +15,11 @@ class Settings(BaseSettings):
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24
 
-    # Business rules
+    # Business & Runtime rules
     DEFAULT_COMMISSION_PERCENT: float = 10.0
     DEFAULT_SEARCH_RADIUS_KM: float = 10.0
+    ENABLE_DEMO_SEED: bool = True
+    CORS_ORIGINS: str = "http://localhost:3000,http://localhost:8081,http://localhost:19006"
 
     # External Webhooks & Providers (set via environment variables)
     RAZORPAY_KEY_ID: str = ""
