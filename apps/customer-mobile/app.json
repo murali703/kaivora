@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "KAIVORA",
+    "slug": "kaivora-customer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "kaivora",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#173B35"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.kaivora.customer",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "KAIVORA uses your location to find verified home service professionals near you in Coimbatore."
+      }
+    },
+    "android": {
+      "package": "in.kaivora.customer",
+      "adaptiveIcon": {
+        "backgroundColor": "#173B35"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

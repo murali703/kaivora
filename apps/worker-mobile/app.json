@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "KAIVORA Partner",
+    "slug": "kaivora-worker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "kaivora-worker",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#173B35"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.kaivora.worker",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "KAIVORA Partner shares your location only during active service jobs."
+      }
+    },
+    "android": {
+      "package": "in.kaivora.worker",
+      "adaptiveIcon": {
+        "backgroundColor": "#173B35"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}

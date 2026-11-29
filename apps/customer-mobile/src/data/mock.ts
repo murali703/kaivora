@@ -1,0 +1,86 @@
+export const COIMBATORE_AREAS = [
+  'RS Puram',
+  'Saibaba Colony',
+  'Peelamedu',
+  'Gandhipuram',
+  'Race Course',
+  'Avinashi Road',
+  'Vadavalli',
+  'Singanallur',
+]
+
+export const SERVICE_CATEGORIES = [
+  { id: 'cat-01', name: 'Electrician', slug: 'electrician', icon: 'flash-outline', color: '#F59E0B', bg: '#FEF3C7', basePrice: 199 },
+  { id: 'cat-02', name: 'Plumber', slug: 'plumber', icon: 'water-outline', color: '#3B82F6', bg: '#DBEAFE', basePrice: 249 },
+  { id: 'cat-03', name: 'AC Technician', slug: 'ac-technician', icon: 'snow-outline', color: '#06B6D4', bg: '#CFFAFE', basePrice: 599 },
+  { id: 'cat-04', name: 'Carpenter', slug: 'carpenter', icon: 'hammer-outline', color: '#92400E', bg: '#FEF3C7', basePrice: 249 },
+  { id: 'cat-05', name: 'Painter', slug: 'painter', icon: 'color-palette-outline', color: '#8B5CF6', bg: '#EDE9FE', basePrice: 799 },
+  { id: 'cat-06', name: 'Appliance Repair', slug: 'appliance-repair', icon: 'tv-outline', color: '#EC4899', bg: '#FCE7F3', basePrice: 499 },
+  { id: 'cat-07', name: 'Cleaning', slug: 'cleaning', icon: 'sparkles-outline', color: '#10B981', bg: '#D1FAE5', basePrice: 599 },
+  { id: 'cat-08', name: 'RO Technician', slug: 'ro-technician', icon: 'speedometer-outline', color: '#0EA5E9', bg: '#E0F2FE', basePrice: 299 },
+] as const
+
+export const NEARBY_WORKERS = [
+  {
+    id: 'wkr-01',
+    name: 'Rajan Kumar',
+    category: 'Electrician',
+    rating: 4.8,
+    reviews: 142,
+    jobs: 318,
+    distanceKm: 1.2,
+    area: 'RS Puram',
+    experience: 8,
+    isOnline: true,
+    verified: true,
+  },
+  {
+    id: 'wkr-02',
+    name: 'Murugan S',
+    category: 'Plumber',
+    rating: 4.6,
+    reviews: 98,
+    jobs: 221,
+    distanceKm: 2.4,
+    area: 'Peelamedu',
+    experience: 6,
+    isOnline: true,
+    verified: true,
+  },
+  {
+    id: 'wkr-03',
+    name: 'Prakash T',
+    category: 'AC Technician',
+    rating: 4.9,
+    reviews: 203,
+    jobs: 445,
+    distanceKm: 3.1,
+    area: 'Race Course',
+    experience: 10,
+    isOnline: true,
+    verified: true,
+  },
+]
+
+export const SAMPLE_BOOKINGS = [
+  {
+    id: 'bkg-02',
+    bookingNumber: 'KAI-2024-001235',
+    serviceName: 'AC Service (1 Ton)',
+    workerName: 'Prakash T',
+    status: 'worker_arriving',
+    scheduledAt: 'Today, 10:00 AM',
+    address: '42, Nehru Street, RS Puram, Coimbatore',
+    amount: 599,
+  },
+  {
+    id: 'bkg-01',
+    bookingNumber: 'KAI-2024-001234',
+    serviceName: 'Fan Installation',
+    workerName: 'Rajan Kumar',
+    status: 'completed',
+    scheduledAt: 'Nov 20, 09:00 AM',
+    address: '42, Nehru Street, RS Puram, Coimbatore',
+    amount: 349,
+  },
+]
