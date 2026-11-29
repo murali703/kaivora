@@ -2,7 +2,7 @@
 
 ## 1. Web App (`apps/web`) on Vercel
 1. Import `https://github.com/murali703/kaivora` into Vercel.
-2. Keep the **Root Directory** as `.` (repo root) so `vercel.json` builds `apps/web` together with `packages/*`.
+2. Set **Root Directory** to `apps/web` (so Vercel detects `next` in `apps/web/package.json`, while `apps/web/vercel.json` installs and builds from the monorepo root).
 3. Set `NEXT_PUBLIC_API_URL` to your deployed backend API URL (e.g., `https://kaivora-api.onrender.com/api/v1`).
 
 ## 2. Backend (`backend/`) on Render / Railway / VPS
