@@ -2,24 +2,26 @@ services:
   - type: web
     name: kaivora-api
     runtime: docker
+    plan: free
     dockerfilePath: ./infrastructure/backend.Dockerfile
     dockerContext: .
+    healthCheckPath: /health
     envVars:
       - key: ENVIRONMENT
         value: production
       - key: ENABLE_DEMO_SEED
-        value: "false"
+        value: "true"
       - key: SECRET_KEY
         generateValue: true
       - key: CORS_ORIGINS
-        sync: false
+        value: http://localhost:3000
       - key: DATABASE_URL
         fromDatabase:
           name: kaivora-db
           property: connectionString
       - key: REDIS_URL
         fromService:
-          type: redis
+          type: keyvalue
           name: kaivora-redis
           property: connectionString
       - key: GOOGLE_MAPS_API_KEY
@@ -35,11 +37,13 @@ services:
       - key: OTP_PROVIDER_API_KEY
         sync: false
 
-  - type: redis
+  - type: keyvalue
     name: kaivora-redis
+    plan: free
     ipAllowList: []
 
 databases:
   - name: kaivora-db
+    plan: free
     databaseName: kaivora
     user: kaivora
